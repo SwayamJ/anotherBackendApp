@@ -1,0 +1,70 @@
+### post roles 
+
+post http://localhost:3000/roles
+Content-Type: application/json
+
+{
+    "name":"MANAGER"
+}
+
+### for signup
+
+post http://localhost:3000/signup
+Content-Type: application/json
+
+{
+    "name":"new man1",
+    "email":"manager2@example.com",
+    "password":"manager",
+    "role_id":9
+}
+
+### for login
+post http://localhost:3000/login
+Content-Type: application/json
+
+{
+    "email":"manager2@example.com",
+    "password":"manager"
+}
+
+
+### post users 
+post http://localhost:3000/users
+Content-Type: application/json
+
+{
+    "name":"New User1",
+    "email":"newuser1@example.com",
+    "password":"pass123",
+    "role_id":11
+}
+
+### get users
+get http://localhost:3000/users
+
+### create tickets
+post http://localhost:3000/tickets
+Content-Type: application/json
+
+{
+    "title":"thiss",
+    "description":"stuff",
+    "status":"IN_PROGRESS",
+    "priority":"LOW",
+    "assigned_to":12
+}
+
+### get tickets
+get http://localhost:3000/tickets
+
+### aptch tickets
+
+patch http://localhost:3000/tickets/1/assign
+Content-Type: application/json
+
+{
+    "assigned_to":15
+}
+
+
